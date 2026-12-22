@@ -1,9 +1,62 @@
 <h1 align="center">Hi there 👋 my name is Tjebbe Lodeizen</h1>
-<h3 align="center"> Likes to build sustainable business cases and financial models for renewable-energy projects, analyse ESG and capital-market data, and automate analysis </h3>
+<h3 align="center"> Energy Transition | Energy Markets | AI & Data Analytics | Sustainable Investment</h3>
+
+I combine a background in Finance and Science & Business Innovation with 8+ years of experience across renewable energy, financial markets, investment analysis and strategic advisory.
+
+I enjoy building data-driven solutions and exploring how technology, AI and financial modelling can support better investment decisions and accelerate the energy transition.
 
 - 🔭 I have learned mostly **Python at Vrije Universiteit Amsterdam, LeWagon and CODAM College, the latter also made me familiar with C. At several roles I worked with SQL and PowerBI, such as at Vattenfall and Philips**
 
 - 📫 How to reach me **tjebbelodeizen@gmail.com**
+- Let's connect: https://www.linkedin.com/in/tjebbe-lodeizen-33194125/ 
+
+<h3>Areas of Interest</h3>
+
+⚡ European electricity markets and renewable energy 
+
+🔋 Battery storage, flexibility and energy investment 
+
+🤖 AI, machine learning and data-driven business innovation 
+
+📊 Financial modelling, market intelligence and investment analysis 
+
+🌱 Climate risk, ESG data and sustainable finance
+
+
+<h3>Selected Projects</h3>
+
+<h4>Solar & Storage Investment Lab<h4>
+
+- Financial and market analysis of solar energy and battery storage.
+- Investment modelling and scenario analysis.
+- Exploring the economics of renewable energy projects.
+
+<h4>Energy Market Intelligence</h4>
+
+- Exploring European and global solar and storage markets.
+- Data analysis and visualisation using Python and Tableau.
+
+<h4>CrowdFeel</h4>
+
+- Natural language processing application analysing social media sentiment.
+- Python-based data processing and application development.
+
+<h4>Technical Skills</h4>
+
+Python · SQL · R · C · VBA · Excel · Tableau · Data Analytics · Financial Modelling · Machine Learning
+
+<h4>Education</h4>
+
+- MSc Finance – Vrije Universiteit Amsterdam
+- BSc Science & Business Innovation – Vrije Universiteit Amsterdam
+
+<h4>Current Development</h4>
+
+- CODAM – Intensive C Programming
+- GARP Sustainability and Climate Risk
+- CFA Sustainable Investing
+- Python and AI applications in energy markets
+
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
