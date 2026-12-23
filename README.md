@@ -52,10 +52,10 @@ Python · SQL · R · C · VBA · Excel · Tableau · Data Analytics · Financia
 
 <h4>Current Development</h4>
 
+- Python and AI applications in energy markets
 - CODAM – Intensive C Programming
 - GARP Sustainability and Climate Risk
 - CFA Sustainable Investing
-- Python and AI applications in energy markets
 
 
 <h3 align="left">Connect with me:</h3>
