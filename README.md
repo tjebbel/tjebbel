@@ -1,7 +1,7 @@
 <h1 align="center">Hi there 👋 my name is Tjebbe Lodeizen</h1>
 <h3 align="center"> Energy Transition | Energy Markets | AI & Data Analytics | Sustainable Investment</h3>
 
-I combine a background in Finance and Science & Business Innovation with 8+ years of experience across renewable energy, financial markets, investment analysis and strategic advisory.
+I combine a background in Finance and Science & Business Innovation with 10 years of experience across renewable energy, financial markets, investment analysis and strategic advisory.
 
 I enjoy building data-driven solutions and exploring how technology, AI and financial modelling can support better investment decisions and accelerate the energy transition.
 
