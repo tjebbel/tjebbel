@@ -5,6 +5,12 @@ I combine a background in Finance and Science & Business Innovation with 10 year
 
 I enjoy building data-driven solutions and exploring how technology, AI and financial modelling can support better investment decisions and accelerate the energy transition.
 
+I calculate what sustainable plans cost, earn and avoid, and explain the outcome so that people can decide.
+
+Finance professional with 8+ years of experience in renewable energy, financial markets and technology, at Groendus, Euronext, Vattenfall and Philips among others. MSc Finance and BSc Science & Business Innovation, Vrije Universiteit Amsterdam.
+
+Looking for a permanent role in impact finance or the energy transition. Also available for freelance business cases and impact analysis.
+
 - 🔭 I have learned mostly **Python at Vrije Universiteit Amsterdam, LeWagon and CODAM College, the latter also made me familiar with C. At several roles I worked with SQL and PowerBI, such as at Vattenfall and Philips**
 
 - 📫 How to reach me **tjebbelodeizen@gmail.com**
@@ -31,15 +37,21 @@ I enjoy building data-driven solutions and exploring how technology, AI and fina
 - Investment modelling and scenario analysis.
 - Exploring the economics of renewable energy projects.
 
+https://github.com/tjebbel/solar-storage-investment-lab 
+https://public.tableau.com/app/profile/tjebbe.lodeizen/vizzes
+
 <h4>Energy Market Intelligence</h4>
 
 - Exploring European and global solar and storage markets.
 - Data analysis and visualisation using Python and Tableau.
+https://tjebbel.github.io/climate-tech-investment-intelligence/
 
 <h4>CrowdFeel</h4>
 
 - Natural language processing application analysing social media sentiment.
 - Python-based data processing and application development.
+
+https://github.com/tjebbel/crowdfeel
 
 <h4>Technical Skills</h4>
 
@@ -57,6 +69,8 @@ Python · SQL · R · C · VBA · Excel · Tableau · Data Analytics · Financia
 - GARP Sustainability and Climate Risk
 - CFA Sustainable Investing
 
+https://github.com/tjebbel/vsme-report-copilot
+https://tjebbel.github.io/co2-prijscheck-2028/en/
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
